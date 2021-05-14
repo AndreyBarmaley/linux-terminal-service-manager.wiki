@@ -1,5 +1,5 @@
-Настройка заключается в регистрации службы как unit для systemd:
-
+Настройка заключается в регистрации службы как unit для systemd,  
+ltsm_service.service:
 ```
 [Unit]
 Description=LTSM service
@@ -11,7 +11,8 @@ ExecStart=/usr/local/sbin/LTSM_service
 WantedBy=multi-user.target
 ```
 
-служба запускается с правами root, является менеждером dbus ltsm.manager.service:  
+служба запускается с правами root, является менеждером dbus ltsm.manager.service,
+ltsm.manager.service.conf:
 ```
 <!DOCTYPE busconfig PUBLIC "-//freedesktop//DTD D-BUS Bus Configuration 1.0//EN"
         "http://www.freedesktop.org/standards/dbus/1.0/busconfig.dtd">

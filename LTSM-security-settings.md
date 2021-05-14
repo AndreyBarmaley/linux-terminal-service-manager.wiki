@@ -19,3 +19,26 @@ security/limits.conf example:
 @users		hard	as		262144
 @users		hard	nofile		128
 ```
+
+Аутентификация и авторизация пользователей осуществляется через PAM, рекомендуемый сервисный конфиг:  
+```
+#%PAM-1.0
+auth [user_unknown=ignore success=ok ignore=ignore default=bad] pam_securetty.so
+auth       substack     system-auth
+auth       include      postlogin
+account    required     pam_nologin.so
+account    include      system-auth
+password   include      system-auth
+
+# pam_selinux.so close should be the first session rule
+session    required     pam_selinux.so close
+session    required     pam_loginuid.so
+session    optional     pam_console.so
+
+# pam_selinux.so open should only be followed by sessions to be executed in the user context
+session    required     pam_selinux.so open
+session    required     pam_namespace.so
+session    include      system-auth
+session    include      postlogin
+```
+Так же корректно обрабатывается аудит входа/выхода и несанкционированные попытки доступа в систему  

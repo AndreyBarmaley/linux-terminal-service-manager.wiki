@@ -1,0 +1,29 @@
+Общий конфигурационный файл для сервисов ltsm_service и ltsm_connector,
+valid path: /etc/ltsm/config.json or /etc/ltsm.json
+
+| option                   | value type | description
+|:-------------------------|:----------:|:-----------
+| logging:level            | string     | уровень отладочных сообщений в syslog (error,info,debug)
+| logging:facility         | string     | user,local0-local7
+| encoding:debug           | int        | уровень отладочных сообщений encodings для протокола vnc (0,1,2)
+| encoding:threads         | int        | max количество threads используемых в encodings для протокола vnc (1,2,3,4, hardware_concurrency max)
+| encoding:blacklist       | list       | black list для encodings
+| group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb
+| group:auth               | string     | группа доступа для Xvfb xauthfiles, для администраторов
+| user:xvfb                | string     | пользователь для службы ltsm_connector и Xvfb
+| pam:service              | string     | сервис авторизации в через PAM
+| helper:autocomplete      | bool       | разрешить автодополнения для logins
+| helper:idletimeout       | int        | количество секунд бездействия экрана авторизации
+| helper:accesslist        | list       | фильтр разрешенных logins
+| autocomplete:min         | int        | фильтр uid для списка logins
+| autocomplete:max         | int        | фильтр uid для списка logins
+| helper:dateformat        | string     | формат даты/времени для диалога авторизации
+| helper:title             | string     | заголовок окна
+| login:failures_count     | int        | количество неудачных попыток авторизации
+| session:duration_max_sec | int        | длительность сессии пользователя в секундах
+| session:policy           | string     | политика авторизации в сессию: authlock, authtake, authshare
+| default:width            | int        | ширина экрана для Xfvb
+| default:height           | int        | высота экрана для Xvfb
+| display:min              | int        | нижняя граница нумерации displays
+| display:max              | int        | верхняя граница нумерации displays (limits = display:max - display:min)
+| display:solid            | string     | default background color

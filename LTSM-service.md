@@ -1,0 +1,31 @@
+Настройка заключается в регистрации службы как unit для systemd:
+
+```
+[Unit]
+Description=LTSM service
+
+[Service]
+ExecStart=/usr/local/sbin/LTSM_service
+
+[Install]
+WantedBy=multi-user.target
+```
+
+служба запускается с правами root, является менеждером dbus ltsm.manager.service:  
+```
+<!DOCTYPE busconfig PUBLIC "-//freedesktop//DTD D-BUS Bus Configuration 1.0//EN"
+        "http://www.freedesktop.org/standards/dbus/1.0/busconfig.dtd">
+<busconfig>
+    <policy user="root">
+        <allow own="ltsm.manager.service" />
+        <allow send_destination="ltsm.manager.service" />
+        <allow send_interface="ltsm.manager.service" />
+    </policy>
+
+    <policy group="ltsm-dbus">
+        <allow send_destination="ltsm.manager.service" />
+    </policy>
+</busconfig>
+```
+доступ **не должен быть публичным**!  
+соответсвенно в указанную группу ltsm-dbus нужно добавить пользователя службы ltsm_connector и администратора системы LTSM

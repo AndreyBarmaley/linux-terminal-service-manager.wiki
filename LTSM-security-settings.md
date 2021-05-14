@@ -11,5 +11,11 @@ useradd -c "LTSM xvfb user" -d /var/lib/ltsm -g ltsm-shm -G ltsm-auth,ltsm-dbus 
 группа **ltsm-auth** используется для ограничения прав доступа на **xauthfile** для сессий пользователей  
 пользователь **ltsm-xvfb** для сервиса **ltsm_connector** и **Xvfb**, их можно разделить но в системном **Xvfb** доступ к **shm** ограничен с правами 600  
 
-Ограничение ресурсов для сессий пользователей реализуется через системные возможности **pam_limits**, security/limits.conf  
-
+Ограничение ресурсов для сессий пользователей реализуется через системные возможности **pam_limits**,  
+security/limits.conf example:
+```
+@users		hard	nproc		30
+@users		hard	priority	10
+@users		hard	as		262144
+@users		hard	nofile		128
+```

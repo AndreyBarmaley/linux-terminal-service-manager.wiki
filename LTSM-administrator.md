@@ -10,5 +10,6 @@
 используя штатные утилиты **zenity** и **inotify-tools** можно организовать вывод сообщений в любом графическом окружении.
 
 # Подключение к сессиям
-Необходимы права на группу ltsm-auth, см информацию по группам  
+Необходимы права на группу ltsm-auth, см [информацию по группам](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-security-settings)  
+
 

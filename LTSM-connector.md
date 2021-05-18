@@ -35,7 +35,7 @@ WantedBy=multi-user.target
 | RRE       | +
 | CORRE     | +
 | HEXTILE   | +
-| ZRLE      | in development
+| TRLE      | +
 
 # RDP
 not support, in development

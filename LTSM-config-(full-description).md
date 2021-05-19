@@ -28,3 +28,8 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | display:min              | int        | нижняя граница нумерации displays
 | display:max              | int        | верхняя граница нумерации displays (limits = display:max - display:min)
 | display:solid            | string     | default background color
+
+# Политика авторизации
+ **authlock** - при успешной авторизации, если сессия используется уже с другого адреса, вы получите ошибку **session busy, from ipaddress**  
+ **authtake** - при успешной авторизации предыдущий коннект закрывается  
+ **authshare** - разрешен доступ к экрану для множественных коннектов  

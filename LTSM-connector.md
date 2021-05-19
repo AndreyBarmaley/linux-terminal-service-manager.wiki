@@ -1,4 +1,6 @@
-Настройка заключается в регистрации службы как unit для systemd,  
+На каждое клиентское подключение запускается отдельный **ltsm_connector**  
+
+Настройка заключается в регистрации службы как **unit** для **systemd**,  
 ltsm_connector_vnc@.service:
 ```
 [Socket]
@@ -34,8 +36,13 @@ WantedBy=multi-user.target
 | RAW       | +
 | RRE       | +
 | CORRE     | +
+| ZLIB      | +
 | HEXTILE   | +
 | TRLE      | +
 
 # RDP
 not support, in development
+
+# Дополнительно
+Так же через коннектор есть возможность отрисовывать дополнительные графические примитивы, например для информирования сессии  
+![screenshot_20210519_161902](https://user-images.githubusercontent.com/8620726/118780473-9bd75200-b87b-11eb-81e0-fe8c5a29ba5a.png)

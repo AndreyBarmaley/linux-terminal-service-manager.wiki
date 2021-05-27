@@ -13,4 +13,5 @@
 используя штатные утилиты **zenity** и **inotify-tools** можно организовать вывод сообщений в любом графическом окружении.
 
 # Подключение к сессиям LTSM_sdl2x11
+Дополнительные аргументы запуска: --auth <authfile> --display <num> --scale <WidthxHeight>  
 Необходимы права на группу **ltsm-auth**, см [информацию по группам](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-security-settings)  

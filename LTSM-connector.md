@@ -20,7 +20,7 @@ After=network.target ltsm_service.service
 
 [Service]
 Type=simple
-ExecStart=/usr/local/sbin/LTSM_connector --type vnc --tls
+ExecStart=/usr/local/sbin/LTSM_connector --type vnc
 User=ltsm-xvfb
 Group=ltsm-shm
 StandardInput=socket
@@ -41,7 +41,7 @@ WantedBy=multi-user.target
 | TRLE/ZRLE         | +
 
 # TLS
-TLS support, testing mode, run with key --tls
+VenCrypt TLSNONE level supported.
 
 # RDP
 in development

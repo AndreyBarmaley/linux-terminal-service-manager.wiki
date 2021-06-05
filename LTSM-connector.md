@@ -20,7 +20,7 @@ After=network.target ltsm_service.service
 
 [Service]
 Type=simple
-ExecStart=/usr/local/sbin/LTSM_connector --type vnc
+ExecStart=/usr/local/sbin/LTSM_connector --type vnc --tls
 User=ltsm-xvfb
 Group=ltsm-shm
 StandardInput=socket
@@ -31,17 +31,20 @@ WantedBy=multi-user.target
 ```
 
 # VNC
-| encodings | status
-|:----------|:-------
-| RAW       | +
-| RRE       | +
-| CORRE     | +
-| ZLIB      | +
-| HEXTILE   | +
-| TRLE/ZRLE | +
+| encodings         | status
+|:------------------|:-------
+| RAW               | +
+| RRE               | +
+| CORRE             | +
+| ZLIB              | +
+| HEXTILE/ZLIBHEX   | +
+| TRLE/ZRLE         | +
+
+# TLS
+TLS support, testing mode, run with key --tls
 
 # RDP
-not support, in development
+in development
 
 # Дополнительно
 Так же через коннектор есть возможность отрисовывать дополнительные графические примитивы, например для информирования сессии  

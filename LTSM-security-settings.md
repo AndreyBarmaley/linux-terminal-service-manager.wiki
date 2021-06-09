@@ -45,3 +45,4 @@ session    include      postlogin
 
 # Шифрование трафика  
 Шифрование поддерживается с помощью библиотеки gnutls, новые версии gnutls поддерживают ГОСТ алгоритмы шифрования.  
+см соответствующие [настройки конфигурации](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  

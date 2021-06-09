@@ -8,6 +8,9 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | encoding:debug           | int        | уровень отладочных сообщений encodings для протокола vnc (0,1,2)
 | encoding:threads         | int        | max количество threads используемых в encodings для протокола vnc (1,2,3,4, hardware_concurrency max)
 | encoding:blacklist       | list       | black list для encodings
+| gnutls:disable           | bool       | выключить gnutls, (по умолчанию false)
+| gnutls:debug             | int        | уровень отладки gnutls (параметр для gnutls_global_set_log_level)
+| gnutls:priority          | string     | набор алгоритмов для согласования протокола tls, (по умолчанию "NORMAL:+ANON-ECDH:+ANON-DH")
 | group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb
 | group:auth               | string     | группа доступа для Xvfb xauthfiles, для администраторов
 | user:xvfb                | string     | пользователь для службы ltsm_connector и Xvfb

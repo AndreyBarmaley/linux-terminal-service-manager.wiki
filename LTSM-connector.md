@@ -41,7 +41,7 @@ WantedBy=multi-user.target
 | TRLE/ZRLE         | +
 
 # TLS
-VenCrypt TLSNONE level supported.
+VenCrypt **TLSNone** and **X509None** level supported.
 
 # RDP
 in development

@@ -15,3 +15,4 @@
 # Подключение к сессиям LTSM_sdl2x11
 Дополнительные аргументы запуска: **--auth** [authfile] **--display** [num] **--scale** [WidthxHeight] подставляются автоматически при запуске из LSTM_sessions  
 Для доступа к **authfile** выбранной сессии необходимы права на группу **ltsm-auth**, см [информацию по группам](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-security-settings)  
+![ltsm_show_session](https://user-images.githubusercontent.com/8620726/123924343-67c27700-d979-11eb-9802-723d043f9f6f.png)  

@@ -11,6 +11,11 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | gnutls:disable           | bool       | выключить gnutls, (по умолчанию false)
 | gnutls:debug             | int        | уровень отладки gnutls (параметр для gnutls_global_set_log_level)
 | gnutls:priority          | string     | набор алгоритмов для согласования протокола tls, (по умолчанию "NORMAL:+ANON-ECDH:+ANON-DH")
+| gnutls:anonmode          | bool       | режим работы TLS туннеля: анонимный или x509
+| gnutls:cafile            | string     | парамеры для x509
+| gnutls:crlfile           | string     | парамеры для x509
+| gnutls:certfile          | string     | парамеры для x509
+| gnutls:keyfile           | string     | парамеры для x509
 | group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb
 | group:auth               | string     | группа доступа для Xvfb xauthfiles, для администраторов
 | user:xvfb                | string     | пользователь для службы ltsm_connector и Xvfb

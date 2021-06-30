@@ -10,7 +10,24 @@
 
 # Отправка сообщения
 При отправке сообщения создается файл в профиле пользователя **$HOME/.ltsm/messages/**,  
-используя штатные утилиты **zenity** и **inotify-tools** можно организовать вывод сообщений в любом графическом окружении.
+используя штатные утилиты **zenity** и **inotify-tools** можно организовать вывод сообщений в любом графическом окружении.  
+
+пример скрипта:
+```
+#!/bin/bash
+
+SPOOL=${HOME}/.ltsm/messages
+
+while true; do
+    FILE=$(inotifywait -q -e close_write ${SPOOL} | awk '{ print $1"/"$3 }')
+
+    if [ -f ${FILE} ]; then
+        MSG=$(cat ${FILE})
+        zenity --info --no-wrap --text "${MSG}"
+        rm -f ${FILE}
+    fi
+done
+```
 
 # Подключение к сессиям LTSM_sdl2x11
 Дополнительные аргументы запуска: **--auth** [authfile] **--display** [num] **--scale** [WidthxHeight] подставляются автоматически при запуске из LSTM_sessions  

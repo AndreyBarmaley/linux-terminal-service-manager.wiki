@@ -19,6 +19,7 @@ while inotifywait -qq -e close_write ${INFO}; do
     . ${INFO}
 
     echo ${LTSM_REMOTEADDR}
+    # добавить реконнект на удаленный ресурс
 done
 
 ```

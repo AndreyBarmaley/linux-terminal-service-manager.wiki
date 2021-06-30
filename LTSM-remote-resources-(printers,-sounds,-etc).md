@@ -15,7 +15,7 @@ LTSM_TYPECONN=vnc
 
 INFO=${HOME}/.ltsm/conninfo
 
-while inotifywait -q -e close_write ${INFO} > /dev/null 2>&1; do
+while inotifywait -qq -e close_write ${INFO}; do
     . ${INFO}
 
     echo ${LTSM_REMOTEADDR}

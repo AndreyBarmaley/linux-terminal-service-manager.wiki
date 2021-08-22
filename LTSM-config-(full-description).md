@@ -3,19 +3,22 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 
 | option                   | value type | description
 |:-------------------------|:----------:|:-----------
-| logging:level            | string     | уровень отладочных сообщений в syslog (error,info,debug)
+| service:debug            | string     | уровень отладочных сообщений в syslog (error,info,debug) для service службы
+| connector:debug          | string     | уровень отладочных сообщений в syslog (error,info,debug) для коннектора
 | logging:facility         | string     | user,local0-local7
-| encoding:debug           | int        | уровень отладочных сообщений encodings для протокола vnc (0,1,2)
-| encoding:threads         | int        | max количество threads используемых в encodings для протокола vnc (1,2,3,4, hardware_concurrency max)
-| encoding:blacklist       | list       | black list для encodings
-| gnutls:disable           | bool       | выключить gnutls, (по умолчанию false)
-| gnutls:debug             | int        | уровень отладки gnutls (параметр для gnutls_global_set_log_level)
-| gnutls:priority          | string     | набор алгоритмов для согласования протокола tls, (по умолчанию "NORMAL:+ANON-ECDH:+ANON-DH")
-| gnutls:anonmode          | bool       | режим работы TLS туннеля: анонимный или x509
-| gnutls:cafile            | string     | парамеры для x509
-| gnutls:crlfile           | string     | парамеры для x509
-| gnutls:certfile          | string     | парамеры для x509
-| gnutls:keyfile           | string     | парамеры для x509
+| vnc:encoding:debug       | int        | уровень отладочных сообщений encodings для протокола vnc (0,1,2)
+| vnc:encoding:threads     | int        | max количество threads используемых в encodings для протокола vnc (1,2,3,4, hardware_concurrency max)
+| vnc:encoding:blacklist   | list       | black list для encodings
+| vnc:gnutls:disable       | bool       | выключить gnutls, (по умолчанию false)
+| vnc:gnutls:debug         | int        | уровень отладки gnutls (параметр для gnutls_global_set_log_level)
+| vnc:gnutls:priority      | string     | набор алгоритмов для согласования протокола tls, (по умолчанию "NORMAL:+ANON-ECDH:+ANON-DH")
+| vnc:gnutls:anonmode      | bool       | режим работы TLS туннеля: анонимный или x509
+| vnc:gnutls:cafile        | string     | параметры x509 для коннектора vnc
+| vnc:gnutls:crlfile       | string     | параметры x509 для коннектора vnc
+| vnc:gnutls:certfile      | string     | параметры x509 для коннектора vnc
+| vnc:gnutls:keyfile       | string     | параметры x509 для коннектора vnc
+| rdp:server:certfile      | string     | параметры x509 для коннектора rdp
+| rdp:server:keyfile       | string     | параметры x509 для коннектора rdp
 | group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb
 | group:auth               | string     | группа доступа для Xvfb xauthfiles, для администраторов
 | user:xvfb                | string     | пользователь для службы ltsm_connector и Xvfb

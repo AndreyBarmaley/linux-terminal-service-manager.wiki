@@ -41,6 +41,10 @@ WantedBy=multi-user.target
 * VenCrypt **TLSNone**
 * VenCrypt **X509None**
 
+#### Clipboard support:
+* primary
+* secondary
+
 Дополнительные параметры для конфигурации VNC смотрите в [настройках](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  
 
 ## RDP
@@ -72,6 +76,11 @@ StandardOutput=socket
 [Install]
 WantedBy=multi-user.target
 ```
+
+#### Supported codecs
+* Bitmap
+* RemoteFX (in development)
+* NSCodes (not supported)
 
 Дополнительные параметры для конфигурации RDP смотрите в [настройках](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  
 

@@ -41,6 +41,8 @@ WantedBy=multi-user.target
 * VenCrypt **TLSNone**
 * VenCrypt **X509None**
 
+Дополнительные параметры для конфигурации VNC смотрите в [настройках](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  
+
 ## RDP
 Настройка обработчика протокола RDP заключается в регистрации службы как **unit** для **systemd**,  
 `ltsm_connector_rdp@.service`:
@@ -70,6 +72,8 @@ StandardOutput=socket
 [Install]
 WantedBy=multi-user.target
 ```
+
+Дополнительные параметры для конфигурации RDP смотрите в [настройках](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  
 
 ## Дополнительно
 Так же через коннектор есть возможность рисовать поверх сессии дополнительные графические примитивы, например для информирования  

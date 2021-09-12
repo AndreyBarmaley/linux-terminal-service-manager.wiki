@@ -82,6 +82,9 @@ WantedBy=multi-user.target
 * RemoteFX (in development)
 * NSCodes (not supported)
 
+#### Clipboard support:
+* in development
+
 Дополнительные параметры для конфигурации RDP смотрите в [настройках](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  
 
 ## Дополнительно

@@ -17,6 +17,13 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | vnc:gnutls:crlfile       | string     | параметры x509 для коннектора vnc
 | vnc:gnutls:certfile      | string     | параметры x509 для коннектора vnc
 | vnc:gnutls:keyfile       | string     | параметры x509 для коннектора vnc
+| rdp:wlog:level           | string     | уровень отладочных сообщений для протокола rdp trace,debug,info,warn,error,fatal,off (по умолчанию "error")
+| rdp:security:rdp         | boolean    | поддержка уровня безопасности RDP (по умолчанию true)
+| rdp:security:tls         | boolean    | поддержка уровня безопасности TLS (по умолчанию true)
+| rdp:security:nla         | boolean    | поддержка уровня безопасности NLA (по умолчанию false)
+| rdp:tls:level            | integer    | 1,2,3,4,5 (see [SSL_get_security_level](https://www.openssl.org/docs/man1.1.0/man3/SSL_get_security_level.html)) (по умолчанию 1)
+| rdp:encryption:level     | string     | compatible, higth, low, fips (по умолчанию "compatible")
+| rdp:codec:remotefx       | boolean    | поддержка кодека remotefx (false)
 | rdp:server:certfile      | string     | параметры x509 для коннектора rdp
 | rdp:server:keyfile       | string     | параметры x509 для коннектора rdp
 | group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb

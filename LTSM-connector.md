@@ -88,5 +88,33 @@ WantedBy=multi-user.target
 Дополнительные параметры для конфигурации RDP смотрите в [настройках](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  
 
 ## Дополнительно
+
+#### XINET version
+```
+service rfb
+{
+  port            = 5900
+  disable         = no
+  flags           = REUSE
+  socket_type     = stream
+  wait            = no
+  user            = ltsm-xvfb
+  server          = /usr/local/sbin/LTSM_connector
+  server_args     = --type vnc
+}
+
+service ms-wbt-server
+{
+  port            = 3389
+  disable         = no
+  flags           = REUSE
+  socket_type     = stream
+  wait            = no
+  user            = ltsm-xvfb
+  server          = /usr/local/sbin/LTSM_connector
+  server_args     = --type rdp
+}
+```
+
 Так же через коннектор есть возможность рисовать поверх сессии дополнительные графические примитивы, например для информирования  
 ![screenshot_20210519_161902](https://user-images.githubusercontent.com/8620726/118780473-9bd75200-b87b-11eb-81e0-fe8c5a29ba5a.png)

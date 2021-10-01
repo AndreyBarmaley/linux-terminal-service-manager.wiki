@@ -23,7 +23,6 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | rdp:security:nla         | boolean    | поддержка уровня безопасности NLA (по умолчанию false)
 | rdp:tls:level            | integer    | 1,2,3,4,5 (see [SSL_get_security_level](https://www.openssl.org/docs/man1.1.0/man3/SSL_get_security_level.html)) (по умолчанию 1)
 | rdp:encryption:level     | string     | compatible, higth, low, fips (по умолчанию "compatible")
-| rdp:codec:remotefx       | boolean    | поддержка кодека remotefx (false)
 | rdp:server:certfile      | string     | параметры x509 для коннектора rdp
 | rdp:server:keyfile       | string     | параметры x509 для коннектора rdp
 | group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb

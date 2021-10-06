@@ -23,3 +23,14 @@ while inotifywait -qq -e close_write ${INFO}; do
 done
 
 ```
+
+### pulseaudio redirect
+sound redirect on:  
+```
+pax11publish -e -S client-hostname
+```
+
+sound redirect off:
+```
+pax11publish -e -r
+```

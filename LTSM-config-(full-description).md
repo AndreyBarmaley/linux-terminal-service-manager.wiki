@@ -47,6 +47,10 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | display:min              | int        | нижняя граница нумерации displays
 | display:max              | int        | верхняя граница нумерации displays (limits = display:max - display:min)
 | display:solid            | string     | default background color
+| session:connect          | string     | скрипт выполняется с правами пользователя при коннекте в сессию, (переменные подстановки %{display}, %{user})
+| session:disconnect       | string     | скрипт выполняется с правами пользователя при отключении сеанса, (переменные подстановки %{display}, %{user})
+| system:connect           | string     | скрипт выполняется с системными правами, при входк пользователя в новую сессию, (рекомендуемое значение: "/usr/bin/sessreg -a -l :%{display} %{user}")
+| system:disconnect        | string     | скрипт выполняется с системными правами, при выходе пользователя из рабочей сессии, (рекомендуемое значение: "/usr/bin/sessreg -d -l :%{display} %{user}")
 
 # Политика авторизации
  **authlock** - при успешной авторизации, если сессия используется уже с другого адреса, вы получите ошибку **session busy, from ipaddress**  

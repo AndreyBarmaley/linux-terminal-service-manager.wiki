@@ -47,6 +47,7 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | display:min              | int        | нижняя граница нумерации displays
 | display:max              | int        | верхняя граница нумерации displays (limits = display:max - display:min)
 | display:solid            | string     | default background color
+| xauth:file               | string     | формат файла авторизации X11 (возможные замены %{pid}, %{display}, %{remoteaddr})
 | session:connect          | string     | скрипт выполняется с правами пользователя при коннекте в сессию, (переменные подстановки %{display}, %{user})
 | session:disconnect       | string     | скрипт выполняется с правами пользователя при отключении сеанса, (переменные подстановки %{display}, %{user})
 | system:connect           | string     | скрипт выполняется с системными правами, при входе пользователя в новую сессию, (рекомендуемое значение: "/usr/bin/sessreg -a -l :%{display} %{user}")

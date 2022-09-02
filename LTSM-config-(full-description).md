@@ -29,11 +29,12 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | group:auth               | string     | группа доступа для Xvfb xauthfiles, для администраторов
 | user:xvfb                | string     | пользователь для службы ltsm_connector и Xvfb
 | pam:service              | string     | сервис авторизации в через PAM
+| access:group             | string     | фильтр разрешенных logins по группе
+| access:uid:min           | int        | фильтр uid для списка разрешенных logins
+| access:uid:max           | int        | фильтр uid для списка разрешенных logins
+| access:users             | list       | фильтр разрешенных logins списком
 | helper:autocomplete      | bool       | разрешить автодополнения для logins
 | helper:idletimeout       | int        | количество секунд бездействия экрана авторизации
-| helper:accesslist        | list       | фильтр разрешенных logins
-| autocomplete:min         | int        | фильтр uid для списка logins
-| autocomplete:max         | int        | фильтр uid для списка logins
 | helper:dateformat        | string     | формат даты/времени для диалога авторизации
 | helper:title             | string     | заголовок окна
 | login:failures_count     | int        | количество неудачных попыток авторизации

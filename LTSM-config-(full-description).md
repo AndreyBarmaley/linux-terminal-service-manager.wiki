@@ -42,7 +42,6 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | session:policy           | string     | политика авторизации в сессию: authlock, authtake, authshare
 | informer:path            | string     | утилита диалога (/usr/bin/zenity)
 | informer:args            | string     | дополнительные параметры "--info --no-wrap --text %{msg}" 
-| script:shutdown          | string     | дополнительный script с парамертами $display $user, вызывается при закрытии сессии
 | default:width            | int        | ширина экрана для Xfvb
 | default:height           | int        | высота экрана для Xvfb
 | display:min              | int        | нижняя граница нумерации displays

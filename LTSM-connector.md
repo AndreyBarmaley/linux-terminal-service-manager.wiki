@@ -79,11 +79,11 @@ WantedBy=multi-user.target
 
 #### Supported codecs
 * Bitmap
-* RemoteFX (in development)
+* RemoteFX (not supported)
 * NSCodes (not supported)
 
 #### Clipboard support:
-* in development
+* not supported
 
 Дополнительные параметры для конфигурации RDP смотрите в [настройках](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-config-(full-description))  
 

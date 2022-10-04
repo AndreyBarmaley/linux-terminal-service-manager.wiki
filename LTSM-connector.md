@@ -25,6 +25,10 @@ Group=ltsm-shm
 StandardInput=socket
 StandardOutput=socket
 
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=full
+
 [Install]
 WantedBy=multi-user.target
 ```
@@ -72,6 +76,10 @@ User=ltsm-xvfb
 Group=ltsm-shm
 StandardInput=socket
 StandardOutput=socket
+
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=full
 
 [Install]
 WantedBy=multi-user.target

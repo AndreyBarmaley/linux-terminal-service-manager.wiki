@@ -1,9 +1,11 @@
 Ограничение сервисов через **systemd**
 ```
+PrivateTmp=false
 PrivateDevices=true
 ProtectSystem=full
 ```
 
+* **PrivateTmp** - доступ в /tmp необходим, т.к. там создается стандартный сокет от системы X11
 * **PrivateDevices** — отбирает доступ к устройствам из /dev, оставляя доступ только к стандартным устройствам, вроде /dev/null, /dev/zero, /dev/random и прочим.  
 * **ProtectSystem** — монтирует /usr и /boot в режим только для чтения, а при передаче аргумента «full», делает то же самое еще и с /etc.  
 

@@ -9,6 +9,15 @@ ProtectSystem=full
 * **PrivateDevices** — отбирает доступ к устройствам из /dev, оставляя доступ только к стандартным устройствам, вроде /dev/null, /dev/zero, /dev/random и прочим.  
 * **ProtectSystem** — монтирует /usr и /boot в режим только для чтения, а при передаче аргумента «full», делает то же самое еще и с /etc.  
 
+Для работы менеджера необходимы следующие capabilites:
+```
+CapabilityBoundingSet=CAP_KILL CAP_CHOWN CAP_SETUID CAP_SETGID CAP_SYSLOG CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH
+```
+Для работы коннектора необходимы следующие capabilites:
+```
+CapabilityBoundingSet=CAP_IPC_LOCK CAP_SYSLOG CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH
+```
+
 Ограничение прав реализуется через группы, рекомендуемая схема групп:  
 ```
 groupadd -r ltsm-shm

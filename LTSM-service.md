@@ -7,6 +7,10 @@ Description=LTSM service
 [Service]
 ExecStart=/usr/local/sbin/LTSM_service
 
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=full
+
 [Install]
 WantedBy=multi-user.target
 ```

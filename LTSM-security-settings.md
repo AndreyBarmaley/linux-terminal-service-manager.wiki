@@ -11,7 +11,7 @@ ProtectSystem=full
 
 Для работы менеджера необходимы следующие capabilites:
 ```
-CapabilityBoundingSet=CAP_KILL CAP_CHOWN CAP_SETUID CAP_SETGID CAP_SYSLOG CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH
+CapabilityBoundingSet=CAP_KILL CAP_FOWNER CAP_CHOWN CAP_SETUID CAP_SETGID CAP_SYSLOG CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH
 ```
 Для работы коннектора необходимы следующие capabilites:
 ```

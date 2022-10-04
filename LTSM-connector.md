@@ -27,6 +27,7 @@ StandardOutput=socket
 
 PrivateDevices=true
 ProtectSystem=full
+CapabilityBoundingSet=CAP_IPC_LOCK CAP_SYSLOG CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH
 
 [Install]
 WantedBy=multi-user.target
@@ -78,6 +79,7 @@ StandardOutput=socket
 
 PrivateDevices=true
 ProtectSystem=full
+CapabilityBoundingSet=CAP_IPC_LOCK CAP_SYSLOG CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH
 
 [Install]
 WantedBy=multi-user.target

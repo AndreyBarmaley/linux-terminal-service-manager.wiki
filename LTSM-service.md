@@ -9,6 +9,7 @@ ExecStart=/usr/local/sbin/LTSM_service
 
 PrivateDevices=true
 ProtectSystem=full
+CapabilityBoundingSet=CAP_KILL CAP_CHOWN CAP_SETUID CAP_SETGID CAP_SYSLOG CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH
 
 [Install]
 WantedBy=multi-user.target

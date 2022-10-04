@@ -25,7 +25,6 @@ Group=ltsm-shm
 StandardInput=socket
 StandardOutput=socket
 
-PrivateTmp=true
 PrivateDevices=true
 ProtectSystem=full
 
@@ -77,7 +76,6 @@ Group=ltsm-shm
 StandardInput=socket
 StandardOutput=socket
 
-PrivateTmp=true
 PrivateDevices=true
 ProtectSystem=full
 

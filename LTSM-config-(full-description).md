@@ -40,8 +40,7 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | login:failures_count     | int        | количество неудачных попыток авторизации
 | session:duration_max_sec | int        | длительность сессии пользователя в секундах
 | session:policy           | string     | политика авторизации в сессию: authlock, authtake, authshare
-| informer:path            | string     | утилита диалога (/usr/bin/zenity)
-| informer:args            | string     | дополнительные параметры "--info --no-wrap --text %{msg}" 
+| zenity:path              | string     | утилита диалога (/usr/bin/zenity)
 | default:width            | int        | ширина экрана для Xfvb
 | default:height           | int        | высота экрана для Xvfb
 | display:min              | int        | нижняя граница нумерации displays

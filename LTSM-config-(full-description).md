@@ -17,6 +17,7 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | vnc:gnutls:crlfile       | string     | параметры x509 для коннектора vnc
 | vnc:gnutls:certfile      | string     | параметры x509 для коннектора vnc
 | vnc:gnutls:keyfile       | string     | параметры x509 для коннектора vnc
+| vnc:clipboard            | boolean    | использовать clipboard
 | rdp:wlog:level           | string     | уровень отладочных сообщений для протокола rdp trace,debug,info,warn,error,fatal,off (по умолчанию "error")
 | rdp:security:rdp         | boolean    | поддержка уровня безопасности RDP (по умолчанию true)
 | rdp:security:tls         | boolean    | поддержка уровня безопасности TLS (по умолчанию true)
@@ -25,6 +26,14 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | rdp:encryption:level     | string     | compatible, higth, low, fips (по умолчанию "compatible")
 | rdp:server:certfile      | string     | параметры x509 для коннектора rdp
 | rdp:server:keyfile       | string     | параметры x509 для коннектора rdp
+| transfer:file:disabled   | boolean    | разаблокировать передачу фалов через drap&frop
+| transfer:size:max        | integer    | ограничение на макс размер передаваемого файла в байтах
+| transfer:group:only      | string     | разрешение только для группы
+| channel:printer:format   | string     | формат расположения сокета на сервере
+| channel:pulseaudio:format| string     | формат расположения сокета на сервере
+| idle:timeount:sec        | integer    | таймаут бездействия
+| idle:action:path         | string     | запуска программы по таймауту бездействия
+| idle:action:args         | list       | аргументы программы
 | group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb
 | group:auth               | string     | группа доступа для Xvfb xauthfiles, для администраторов
 | user:xvfb                | string     | пользователь для службы ltsm_connector и Xvfb

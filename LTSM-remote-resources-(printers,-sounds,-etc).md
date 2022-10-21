@@ -54,5 +54,5 @@ pax11publish -e -r
 **--certificate CERT_PATH** использовать клиентский сертификат  
 **--tls_priority PRIORITY_STRING** задать cтроку соотвествия алгоритмов для **gnutls**  
 **--accel** включить акселерацию **SDL2**  
-**--fullscreen** перелючить на режим полного экрана  
+**--fullscreen** переключить на режим полного экрана  
 **--geometry WIDTHxHEIGHT** задать точную геометрию окна  

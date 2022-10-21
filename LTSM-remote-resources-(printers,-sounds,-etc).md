@@ -48,6 +48,8 @@ pax11publish -e -r
 **--printer** [socket://127.0.0.1:631] редирект печати (через дополнительный **cups backend**)   
 **--pulse** [unix:///XDG_RUNTIME_DIR/pulse/native] редирект звука **pulseaudio**  
 **--pcscd** [unix:///var/run/pcscd/pcscd.comm] редирект токенов (**pcsc API**)  
+**--sane** редирект сканирования (**sane backend**), в разработке  
+**--share FOLDER_PATH** редирект директории (**FUSE API**), в разработке  
 
 Дополнительные ключи запуска:  
 **--notls** отключить шифрование трафика  

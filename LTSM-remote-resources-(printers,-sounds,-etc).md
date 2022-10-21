@@ -45,16 +45,16 @@ pax11publish -e -r
 Клиент **LTSM_vnc2sdl** имеет расширенные функциональные возможности, такие как редирект печати, звука и токенов.  
 
 Параметры запуска:  
-**--printer** [socket://127.0.0.1:631] редирект печати (через дополнительный **cups backend**)   
-**--pulse** [unix:///XDG_RUNTIME_DIR/pulse/native] редирект звука **pulseaudio**  
-**--pcscd** [unix:///var/run/pcscd/pcscd.comm] редирект токенов (**pcsc API**)  
-**--sane** редирект сканирования (**sane backend**), в разработке  
-**--share FOLDER_PATH** редирект директории (**FUSE API**), в разработке  
+```--printer URL``` редирект печати (через дополнительный **cups backend**), URL по умолчанию ```socket://127.0.0.1:631```  
+```--pulse URL``` редирект звука (**pulseaudio API**), URL по умолчанию ```unix:///XDG_RUNTIME_DIR/pulse/native```  
+```--pcscd URL``` редирект токенов (**pcsc API**), URL по умолчанию ```unix:///var/run/pcscd/pcscd.comm```  
+```--sane URL``` редирект сканирования документов (**sane backend API**), **в разработке**  
+```--share FOLDER_PATH``` редирект директории (**FUSE API**), **в разработке**  
 
 Дополнительные ключи запуска:  
-**--notls** отключить шифрование трафика  
-**--certificate CERT_PATH** использовать клиентский сертификат  
-**--tls_priority PRIORITY_STRING** задать cтроку соотвествия алгоритмов для **gnutls**  
-**--accel** включить акселерацию **SDL2**  
-**--fullscreen** переключить на режим полного экрана  
-**--geometry WIDTHxHEIGHT** задать точную геометрию окна  
+```--notls``` отключить шифрование трафика  
+```--certificate CERT_PATH``` использовать клиентский сертификат  
+```--tls_priority PRIORITY_STRING``` задать cтроку соотвествия алгоритмов для gnutls  
+```--accel``` включить акселерацию **SDL2**  
+```--fullscreen``` переключить на режим полного экрана  
+```--geometry WIDTHxHEIGHT``` задать точную геометрию окна  

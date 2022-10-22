@@ -48,7 +48,7 @@ pax11publish -e -r
 ```--printer URL``` редирект печати (через дополнительный **cups backend**), URL по умолчанию ```socket://127.0.0.1:631```  
 ```--pulse URL``` редирект звука (**pulseaudio API**), URL по умолчанию ```unix:///XDG_RUNTIME_DIR/pulse/native```  
 ```--pcscd URL``` редирект токенов (**pcsc API**), URL по умолчанию ```unix:///var/run/pcscd/pcscd.comm```  
-```--sane URL``` редирект сканирования документов (**sane backend API**), **в разработке**  
+```--sane URL``` редирект сканирования документов (**sane backend API**)
 ```--share FOLDER_PATH``` редирект директории (**FUSE API**), **в разработке**  
 
 Дополнительные ключи запуска:  

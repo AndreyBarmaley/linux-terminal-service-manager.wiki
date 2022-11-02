@@ -31,7 +31,9 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | transfer:group:only      | string     | разрешение только для группы
 | channel:printer:format   | string     | формат расположения сокета на сервере
 | channel:pulseaudio:format| string     | формат расположения сокета на сервере
-| idle:timeount:sec        | integer    | таймаут бездействия
+| idle:timeout:login       | int        | количество секунд бездействия экрана авторизации
+| idle:timeout:logout      | int        | длительность сессии пользователя в секундах
+| idle:action:timeout      | integer    | таймаут бездействия
 | idle:action:path         | string     | запуска программы по таймауту бездействия
 | idle:action:args         | list       | аргументы программы
 | group:shm                | string     | группа доступа для пользователя сервиса ltsm_connector и Xvfb
@@ -43,11 +45,9 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | access:uid:max           | int        | фильтр uid для списка разрешенных logins
 | access:users             | list       | фильтр разрешенных logins списком
 | helper:autocomplete      | bool       | разрешить автодополнения для logins
-| helper:idletimeout       | int        | количество секунд бездействия экрана авторизации
 | helper:dateformat        | string     | формат даты/времени для диалога авторизации
 | helper:title             | string     | заголовок окна
 | login:failures_count     | int        | количество неудачных попыток авторизации
-| session:duration_max_sec | int        | длительность сессии пользователя в секундах
 | session:policy           | string     | политика авторизации в сессию: authlock, authtake, authshare
 | zenity:path              | string     | утилита диалога (/usr/bin/zenity)
 | default:width            | int        | ширина экрана для Xfvb
@@ -55,7 +55,7 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | display:min              | int        | нижняя граница нумерации displays
 | display:max              | int        | верхняя граница нумерации displays (limits = display:max - display:min)
 | display:solid            | string     | default background color
-| xauth:file               | string     | формат файла авторизации X11 (возможные замены %{pid}, %{display}, %{remoteaddr})
+| xauth:file               | string     | формат файла авторизации X11 (возможные замены %{pid}, %{display})
 | session:connect          | string     | скрипт выполняется с правами пользователя при коннекте в сессию, (переменные подстановки %{display}, %{user})
 | session:disconnect       | string     | скрипт выполняется с правами пользователя при отключении сеанса, (переменные подстановки %{display}, %{user})
 | system:logon             | string     | скрипт выполняется с системными правами, при входе пользователя в новую сессию, (рекомендуемое значение: "/usr/bin/sessreg -a -l :%{display} %{user}")

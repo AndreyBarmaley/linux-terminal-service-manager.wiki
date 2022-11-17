@@ -45,18 +45,19 @@ pax11publish -e -r
 Клиент **LTSM_vnc2sdl** имеет расширенные функциональные возможности, такие как редирект печати, звука и токенов.  
 
 Параметры запуска:  
-```--printer URL``` редирект печати (через дополнительный **cups backend**), URL по умолчанию ```socket://127.0.0.1:631```  
+```--printer URL``` редирект печати (через дополнительный **cups backend**), URL по умолчанию ```cmd:///usr/bin/lpr```  
 ```--pulse URL``` редирект звука (**pulseaudio API**), URL по умолчанию ```unix:///XDG_RUNTIME_DIR/pulse/native```  
 ```--pcscd URL``` редирект токенов (**pcsc API**), URL по умолчанию ```unix:///var/run/pcscd/pcscd.comm```  
 ```--sane URL``` редирект сканирования документов (через дополнительный **sane backend**), URL по умолчанию ```socket://127.0.0.1:6566```  
-```--share FOLDER_PATH``` редирект директории (**FUSE API**), **в разработке**  
+```--share FOLDER_PATH``` редирект директории (**FUSE API**)
+```--token-lib LIB_PATH``` аутенфикация через токен, (реализовано для rutoken) LIB_PATH по умолчанию ```/usr/lib64/librtpkcs11ecp.so```  
 
 Дополнительные ключи запуска:  
 ```--notls``` отключить шифрование трафика  
-```--cert-file CERT_PATH``` использовать клиентский сертификат  
-```--key-file KEY_PATH``` использовать клиентский сертификат  
-```--ca-file CA_PATH``` использовать CA сертификат  
-```--tls-priority PRIORITY_STRING``` задать cтроку соотвествия алгоритмов для gnutls  
+```--tls-cert-file CERT_PATH``` для tls использовать клиентский сертификат  
+```--tls-key-file KEY_PATH``` для tls использовать клиентский сертификат  
+```--tls-ca-file CA_PATH``` для tls использовать CA сертификат  
+```--tls-priority PRIORITY_STRING``` для tls задать cтроку соотвествия алгоритмов (см gnutls)  
 ```--noaccel``` отключить графическое ускорение для **SDL2**  
 ```--fullscreen``` переключить на режим полного экрана  
 ```--geometry WIDTHxHEIGHT``` задать точную геометрию окна  

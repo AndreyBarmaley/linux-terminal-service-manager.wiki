@@ -49,7 +49,7 @@ pax11publish -e -r
 ```--pulse URL``` редирект звука (**pulseaudio API**), URL по умолчанию ```unix:///XDG_RUNTIME_DIR/pulse/native```  
 ```--pcscd URL``` редирект токенов (**pcsc API**), URL по умолчанию ```unix:///var/run/pcscd/pcscd.comm```  
 ```--sane URL``` редирект сканирования документов (через дополнительный **sane backend**), URL по умолчанию ```socket://127.0.0.1:6566```  
-```--share FOLDER_PATH``` редирект директории (**FUSE API**)
+```--share FOLDER_PATH``` редирект директории (**FUSE API**)  
 ```--token-lib LIB_PATH``` аутенфикация через токен, (реализовано для rutoken) LIB_PATH по умолчанию ```/usr/lib64/librtpkcs11ecp.so```  
 
 Дополнительные ключи запуска:  

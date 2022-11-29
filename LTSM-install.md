@@ -1,3 +1,11 @@
+## build server
+```
+mkdir build && cd build
+cmake -DLTSM_BUILD_SERVER=on ..
+make
+```
+
+## install
 1. [create user](https://github.com/AndreyBarmaley/linux-terminal-service-manager/wiki/LTSM-security-settings) **xvfb-ltsm**  
 2. copy [ltsm.manager.service.conf](https://github.com/AndreyBarmaley/linux-terminal-service-manager/blob/main/etc/dbus-1/ltsm.manager.service.conf) into dir: /etc/dbus-1/system.d  
 3. copy [ltsm_service.service](https://github.com/AndreyBarmaley/linux-terminal-service-manager/blob/main/etc/systemd/ltsm_service.service) into dir: /etc/systemd/system and correct the parameter **ExecStart=**  

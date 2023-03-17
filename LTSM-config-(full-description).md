@@ -18,6 +18,9 @@ valid path: /etc/ltsm/config.json or /etc/ltsm.json
 | vnc:gnutls:certfile      | string     | параметры x509 для коннектора vnc
 | vnc:gnutls:keyfile       | string     | параметры x509 для коннектора vnc
 | vnc:clipboard            | boolean    | использовать clipboard
+| vnc:kerberos:service     | string     | principal сервиса (по умолчанию TERMSRV)
+| vnc:kerberos::keytab     | string     | хранилище ключа для сервиса (по умолчанию /etc/ltsm/termsrv.keytab)
+| vnc:kerberos:trace       | string     | отпределяет переменную среды KRB5_TRACE
 | rdp:wlog:level           | string     | уровень отладочных сообщений для протокола rdp trace,debug,info,warn,error,fatal,off (по умолчанию "error")
 | rdp:security:rdp         | boolean    | поддержка уровня безопасности RDP (по умолчанию true)
 | rdp:security:tls         | boolean    | поддержка уровня безопасности TLS (по умолчанию true)

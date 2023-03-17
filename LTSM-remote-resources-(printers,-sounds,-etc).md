@@ -50,9 +50,11 @@ pax11publish -e -r
 ```--pcscd URL``` редирект токенов (**pcsc API**), URL по умолчанию ```unix:///var/run/pcscd/pcscd.comm```  
 ```--sane URL``` редирект сканирования документов (через дополнительный **sane backend**), URL по умолчанию ```socket://127.0.0.1:6566```  
 ```--share-folder FOLDER_PATH``` редирект директории (**FUSE API**)  
-Параметры аутентификации:
+
+Параметры аутентификации:  
 ```--token-lib LIB_PATH``` аутентификация через токен, (реализовано для rutoken) LIB_PATH по умолчанию ```/usr/lib64/librtpkcs11ecp.so```  
 ```--kerberos <TERMSRV@remotehost.name>``` аутентификация через kerberos (**GSSAPI**)
+
 Дополнительные ключи запуска:  
 ```--notls``` отключить шифрование трафика  
 ```--tls-cert-file CERT_PATH``` для tls использовать клиентский сертификат  
